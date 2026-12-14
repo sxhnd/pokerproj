@@ -38,7 +38,7 @@ public enum Rank {
     }
 
     /**
-     * @return char of card
+     * @return one character symbol used in card notation
      */
     public char getSymbol() {
         return symbol;
